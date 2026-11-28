@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stravoneus.github.io/sitemap.xml
