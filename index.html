@@ -3,309 +3,293 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stravoneus — Software, sistemas y presencia digital</title>
-<meta name="description" content="Stravoneus: sitios web, tiendas online, sistemas a medida e identidad visual para negocios de Paraguay. Desarrollo, puesta en marcha y soporte.">
-<meta name="theme-color" content="#f7f5ef">
-<meta property="og:title" content="Stravoneus — Software y sistemas a medida">
-<meta property="og:description" content="Sitios web, tiendas online, sistemas a medida e identidad visual.">
+<title>Stravoneus — Software con nivel de agencia</title>
+<meta name="description" content="Stravoneus: tiendas online, sistemas de gestión y sitios web para negocios de Paraguay. Desarrollo, puesta en marcha y soporte.">
+<meta name="theme-color" content="#07080a">
+<meta property="og:title" content="Stravoneus — Software con nivel de agencia">
+<meta property="og:description" content="Tiendas online, sistemas de gestión y sitios web para negocios.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0f12'/><g fill='none' stroke='%23c9a227' stroke-width='2' stroke-linecap='round'><path d='M14 8h8a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3v-7'/></g><g fill='%23c9a227'><circle cx='8' cy='7' r='1.7'/><circle cx='12' cy='5' r='1.2'/><circle cx='15.5' cy='3.6' r='.9'/></g></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2307080a'/><g fill='none' stroke='%23c9a227' stroke-width='2' stroke-linecap='round'><path d='M14 8h8a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3v-7'/></g><g fill='%23c9a227'><circle cx='8' cy='7' r='1.7'/><circle cx='12' cy='5' r='1.2'/><circle cx='15.5' cy='3.6' r='.9'/></g></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#servicios">Saltar al contenido</a>
 
-<div class="shell">
+<header class="top">
+  <a class="brand" href="#top" aria-label="Stravoneus, inicio">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M14 8.5h7.5a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-10a3 3 0 0 1-3-3V14"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="8.5" cy="8" r="1.7"/><circle cx="12.4" cy="5.6" r="1.2"/><circle cx="15.4" cy="4" r=".85"/>
+      </g>
+    </svg>
+    <span>stravoneus</span>
+  </a>
 
-  <aside class="rail">
-    <div class="rail__top">
-      <a class="rail__mark" href="#top" aria-label="Stravoneus, inicio">
-        <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
-            <path d="M14 8.5h7.5a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-10a3 3 0 0 1-3-3V14"/>
-          </g>
-          <g fill="currentColor">
-            <circle cx="8.5" cy="8" r="1.7"/><circle cx="12.4" cy="5.6" r="1.2"/><circle cx="15.4" cy="4" r=".85"/>
-          </g>
+  <div class="top__right">
+    <span class="top__note">Desarrollo web y sistemas</span>
+    <span class="pill"><i class="dot" aria-hidden="true"></i>Disponible para proyectos</span>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero__portrait">
+      <img src="assets/portrait.webp" alt="Retrato de Eduardo Fleitas, fundador de Stravoneus" width="800" height="1000">
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 160 160">
+          <defs>
+            <path id="circlePath" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/>
+          </defs>
+          <text>
+            <textPath href="#circlePath" startOffset="0">STRAVONEUS · SOFTWARE · SISTEMAS · PARAGUAY ·</textPath>
+          </text>
+          <circle cx="80" cy="80" r="34" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/>
         </svg>
-      </a>
-      <p class="rail__name">Stravoneus</p>
-      <p class="rail__role">Software y sistemas<br>Paraguay</p>
+      </div>
     </div>
 
-    <nav class="rail__nav" aria-label="Secciones">
-      <a href="#servicios"><span>01</span>Servicios</a>
-      <a href="#trabajo"><span>02</span>Trabajo</a>
-      <a href="#proceso"><span>03</span>Proceso</a>
-      <a href="#capacidades"><span>04</span>Capacidades</a>
-      <a href="#contacto"><span>05</span>Contacto</a>
-    </nav>
+    <div class="hero__copy">
+      <p class="eyebrow">Estudio de software · Paraguay</p>
+      <h1>Software con nivel de agencia, <em>sin precio de agencia.</em></h1>
+      <p class="hero__lead">
+        Diseñamos y construimos tiendas online, sistemas de gestión y sitios que venden.
+        Trabajás directo con quien desarrolla: sin intermediarios, sin vueltas y con el código
+        en tus manos.
+      </p>
+      <div class="hero__actions">
+        <a class="btn-wa" href="https://wa.me/595972373628" target="_blank" rel="noopener">
+          <span>Hablemos por WhatsApp</span>
+          <span class="btn-wa__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4zM12 21a9 9 0 1 1 9-9c0 1.6-.4 3.1-1.2 4.4L21 21l-4.8-1.2A9 9 0 0 1 12 21z"/></svg>
+          </span>
+        </a>
+        <a class="btn-ghost" href="#trabajo">Ver el trabajo</a>
+      </div>
+    </div>
+  </section>
 
-    <div class="rail__foot">
-      <p class="rail__avail"><i class="dot" aria-hidden="true"></i>Tomando proyectos</p>
-      <a class="rail__cta" href="https://wa.me/595972373628" target="_blank" rel="noopener">Hablemos por WhatsApp</a>
-      <a href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
-      <p class="rail__social">
+  <nav class="dock" aria-label="Secciones">
+    <a href="#top" class="is-on">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#trabajo">Trabajo</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="servicios" class="section">
+    <header class="sec">
+      <span class="sec__num">01</span>
+      <h2>Qué hacemos</h2>
+      <p class="sec__note">De la marca al sistema que ordena la operación. Trabajamos con negocios que necesitan resolver algo concreto, no con un catálogo para llenar la página.</p>
+    </header>
+
+    <ul class="services">
+      <li>
+        <span class="services__num">01</span>
+        <h3>Sitios y landing pages</h3>
+        <p>Presencia que vende: diseño propio, textos claros y velocidad. Para que quien te busca te encuentre y te escriba.</p>
+      </li>
+      <li>
+        <span class="services__num">02</span>
+        <h3>Tiendas online</h3>
+        <p>Catálogo con categorías y filtros, carrito, checkout con envío por departamento y panel para cargar productos y seguir pedidos.</p>
+      </li>
+      <li>
+        <span class="services__num">03</span>
+        <h3>Sistemas a medida</h3>
+        <p>Paneles de stock, pedidos, clientes y reportes. Reemplazamos la planilla compartida por algo que no se pisa entre dos personas.</p>
+      </li>
+      <li>
+        <span class="services__num">04</span>
+        <h3>Identidad visual</h3>
+        <p>Logo, paleta y piezas para que la marca se vea igual en la web, en Instagram y en el local. Sin plantillas genéricas.</p>
+      </li>
+      <li>
+        <span class="services__num">05</span>
+        <h3>Soporte y mantenimiento</h3>
+        <p>Hosting, dominio, respaldos, actualizaciones y arreglos. Lo que ya anda sigue andando, y lo que se rompe se resuelve.</p>
+      </li>
+      <li class="services__cta">
+        <p>¿Tenés algo en mente?</p>
+        <a class="arrow" href="https://wa.me/595972373628" target="_blank" rel="noopener">Contanos qué necesitás</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="trabajo" class="section">
+    <header class="sec">
+      <span class="sec__num">02</span>
+      <h2>Trabajo</h2>
+      <p class="sec__note">Proyectos entregados y funcionando. Dos de ellos se usan todos los días para vender.</p>
+    </header>
+
+    <article class="case">
+      <a class="case__media" href="https://www.estrellitababies.com" target="_blank" rel="noopener">
+        <img src="assets/estrellita-home.webp" alt="Portada de la tienda Estrellita Babies" loading="lazy" width="1440" height="900">
+      </a>
+      <div class="case__body">
+        <p class="case__meta"><b>01</b>Tienda online · En producción</p>
+        <h3>Estrellita Babies</h3>
+        <p class="case__text">
+          Tienda de ropa y calzado infantil americano con más de 150 prendas publicadas.
+          Catálogo por categoría, talle y marca, búsqueda, favoritos y compra como invitado.
+          Checkout con envío por departamento, pago por transferencia con comprobante y
+          seguimiento del pedido; panel propio para cargar prendas, fotos y estados.
+        </p>
+        <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React</li><li>Hostinger</li></ul>
+        <p class="case__links">
+          <a class="arrow" href="https://www.estrellitababies.com" target="_blank" rel="noopener">Ver el sitio</a>
+          <span class="case__hint">Código privado</span>
+        </p>
+      </div>
+    </article>
+
+    <article class="case case--flip">
+      <a class="case__media" href="https://github.com/eduardofleitass/Alto_Repuestos" target="_blank" rel="noopener">
+        <img src="assets/alto-home.webp" alt="Portada de la tienda Alto Repuestos" loading="lazy" width="1440" height="900">
+      </a>
+      <div class="case__body">
+        <p class="case__meta"><b>02</b>Tienda online · Cliente real</p>
+        <h3>Alto Repuestos</h3>
+        <p class="case__text">
+          Catálogo con facetas por marca y categoría, ficha con compatibilidad, carrito y
+          checkout con envío por departamento. El stock se descuenta dentro de la transacción,
+          así dos compras simultáneas no venden la misma pieza; el panel del local cambia el
+          estado del pedido y avisa al cliente por WhatsApp.
+        </p>
+        <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React 19</li></ul>
+        <p class="case__links"><span class="case__hint">Repositorio privado · demo a pedido</span></p>
+      </div>
+    </article>
+
+    <article class="case">
+      <a class="case__media case__media--contain" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">
+        <img src="assets/astra.png" alt="Widget Astra Music en la barra de tareas de Windows" loading="lazy" width="680" height="270">
+      </a>
+      <div class="case__body">
+        <p class="case__meta"><b>03</b>App de escritorio · Open source</p>
+        <h3>Astra Music Widget</h3>
+        <p class="case__text">
+          Widget que vive dentro de la barra de tareas de Windows 10 y 11: carátula, título,
+          progreso clicable y controles de la canción, más el volumen de la app. Se engancha a
+          los controles de sesión multimedia de Windows (SMTC) y se distribuye con releases y
+          manifiesto para winget.
+        </p>
+        <ul class="tags"><li>Python</li><li>Win32</li><li>SMTC</li><li>PyInstaller</li></ul>
+        <p class="case__links">
+          <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">Repositorio</a>
+          <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget/releases/latest" target="_blank" rel="noopener">Descargar</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="case case--flip">
+      <a class="case__media" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">
+        <img src="assets/portal.webp" alt="Dashboard del Portal de Herramientas" loading="lazy" width="1440" height="900">
+      </a>
+      <div class="case__body">
+        <p class="case__meta"><b>04</b>Sistema interno · Open source</p>
+        <h3>Portal de Herramientas</h3>
+        <p class="case__text">
+          Un solo lugar para el conocimiento operativo de un equipo de soporte: procedimientos
+          paso a paso, catálogo de errores conocidos con sus diagnósticos y registro de quién
+          hizo qué. Backend NestJS con autenticación JWT, permisos por módulo y frontend React.
+        </p>
+        <ul class="tags"><li>NestJS</li><li>JWT</li><li>React</li><li>Electron</li></ul>
+        <p class="case__links">
+          <a class="arrow" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">Repositorio</a>
+        </p>
+      </div>
+    </article>
+
+    <div class="plates">
+      <article class="plate">
+        <a href="https://github.com/eduardofleitass/TECHNOLOGY_EAS" target="_blank" rel="noopener">
+          <img src="assets/a3.webp" alt="Sitio de A3 Technology E.A.S" loading="lazy" width="1440" height="910">
+        </a>
+        <h3>A3 Technology E.A.S</h3>
+        <p>Sitio corporativo con API de infraestructura TI en un monorepo: NestJS, React 19 y Vitest.</p>
+      </article>
+      <article class="plate">
+        <a href="https://github.com/eduardofleitass/CHAT_DE_PRODUCTOS" target="_blank" rel="noopener">
+          <img src="assets/chat-productos.webp" alt="Chat de productos: app web y app móvil" loading="lazy" width="1440" height="900">
+        </a>
+        <h3>Chat de productos</h3>
+        <p>Chat cliente–comercio con ofertas en tiempo real, en web y móvil. Firebase y NestJS.</p>
+      </article>
+      <article class="plate">
+        <a href="https://github.com/eduardofleitass/jorgelina_beautysalon" target="_blank" rel="noopener">
+          <img src="assets/jorgelina.webp" alt="Sitio de Jorgelina Beauty Salón" loading="lazy" width="1440" height="910">
+        </a>
+        <h3>Jorgelina Beauty Salón</h3>
+        <p>Sitio y panel de gestión para un salón de belleza, con la identidad del local.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="proceso" class="section">
+    <header class="sec">
+      <span class="sec__num">03</span>
+      <h2>Cómo trabajamos</h2>
+      <p class="sec__note">Cuatro etapas, con el alcance y el precio cerrados antes de escribir código.</p>
+    </header>
+
+    <ol class="steps">
+      <li><span>01</span><h3>Relevamiento y propuesta</h3><p>Nos contás qué necesitás y qué usa hoy tu negocio. Te devolvemos una propuesta con alcance, plazo y precio.</p></li>
+      <li><span>02</span><h3>Alcance cerrado</h3><p>Qué entra en la primera versión y qué queda para después, por escrito. Sin costos que aparecen al final.</p></li>
+      <li><span>03</span><h3>Desarrollo por etapas</h3><p>Avanzamos mostrando algo funcionando en cada entrega, probado en navegador real: carrito, pedido, panel, móvil.</p></li>
+      <li><span>04</span><h3>Puesta en marcha y soporte</h3><p>Dominio, hosting, credenciales y una explicación de cómo se usa. Después quedamos para lo que haga falta ajustar.</p></li>
+    </ol>
+  </section>
+
+  <section id="capacidades" class="section">
+    <header class="sec">
+      <span class="sec__num">04</span>
+      <h2>Capacidades</h2>
+      <p class="sec__note">Con qué construimos, sin lista de logos de adorno.</p>
+    </header>
+
+    <dl class="stack">
+      <div><dt>Frontend</dt><dd>React 19 · TypeScript · Vite · Tailwind · React Native (Expo)</dd></div>
+      <div><dt>Backend</dt><dd>NestJS · Node.js · PHP · Prisma · JWT y REST</dd></div>
+      <div><dt>Datos</dt><dd>MySQL · PostgreSQL · MongoDB · Firebase Realtime Database</dd></div>
+      <div><dt>Escritorio</dt><dd>Python · Win32 y SMTC · PyInstaller · Electron</dd></div>
+      <div><dt>Infra y flujo</dt><dd>Docker · Git y GitHub · GitHub Actions · Hostinger · Vercel</dd></div>
+    </dl>
+  </section>
+
+  <footer id="contacto" class="contact">
+    <div class="contact__glow" aria-hidden="true"></div>
+    <p class="eyebrow">05 — Contacto</p>
+    <h2>Contanos qué<br><em>necesitás</em>.</h2>
+    <p class="contact__lead">Escribinos con una idea de lo que querés resolver y te decimos si lo podemos hacer, cuánto lleva y cuánto sale. Sin compromiso.</p>
+    <div class="contact__actions">
+      <a class="btn-wa" href="https://wa.me/595972373628" target="_blank" rel="noopener">
+        <span>Hablemos por WhatsApp</span>
+        <span class="btn-wa__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4zM12 21a9 9 0 1 1 9-9c0 1.6-.4 3.1-1.2 4.4L21 21l-4.8-1.2A9 9 0 0 1 12 21z"/></svg>
+        </span>
+      </a>
+      <a class="btn-ghost" href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
+    </div>
+    <div class="contact__foot">
+      <span>© <span id="year">2026</span> Stravoneus · Asunción, Paraguay</span>
+      <span class="contact__social">
         <a href="https://www.instagram.com/stravoneus/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://github.com/eduardofleitass" target="_blank" rel="noopener">GitHub</a>
-      </p>
+        <a href="https://wa.me/595972373628" target="_blank" rel="noopener">+595 972 373 628</a>
+      </span>
     </div>
-  </aside>
+  </footer>
 
-  <main id="top">
-
-    <section class="hero">
-      <p class="kicker">Estudio de software — Paraguay</p>
-      <h1>Software y sistemas<br>que hacen crecer <em>tu negocio</em>.</h1>
-      <p class="lead">
-        Construimos tiendas online, aplicaciones a medida y la identidad visual que las acompaña.
-        También dejamos todo funcionando: hosting, dominio, respaldos y soporte cuando algo se rompe.
-      </p>
-      <p class="hero__cta">
-        <a class="btn" href="https://wa.me/595972373628" target="_blank" rel="noopener">Contanos tu proyecto</a>
-        <a class="btn btn--ghost" href="#trabajo">Ver el trabajo</a>
-      </p>
-      <dl class="facts">
-        <div><dt>En producción</dt><dd>Dos tiendas con ventas todos los días</dd></div>
-        <div><dt>Especialidad</dt><dd>Tiendas, sistemas de gestión y sitios</dd></div>
-        <div><dt>Base</dt><dd>Asunción · trabajamos a distancia</dd></div>
-      </dl>
-    </section>
-
-    <section id="servicios" class="section">
-      <header class="sec">
-        <span class="sec__num">01</span>
-        <h2>Qué hacemos</h2>
-        <p class="sec__note">De la marca al sistema que ordena la operación. Trabajamos con negocios que necesitan resolver algo concreto, no con un catálogo de servicios para llenar la página.</p>
-      </header>
-
-      <ol class="services">
-        <li>
-          <span class="services__num">01</span>
-          <div>
-            <h3>Sitios y landing pages</h3>
-            <p>Presencia que vende: diseño propio, textos claros y velocidad. Pensado para que quien te busca te encuentre y te escriba.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">02</span>
-          <div>
-            <h3>Tiendas online</h3>
-            <p>Catálogo con categorías y filtros, carrito, checkout con envío por departamento y panel para cargar productos y seguir pedidos.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">03</span>
-          <div>
-            <h3>Sistemas a medida</h3>
-            <p>Paneles de stock, pedidos, clientes y reportes. Reemplazamos la planilla compartida por algo que no se pisa entre dos personas.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">04</span>
-          <div>
-            <h3>Identidad visual</h3>
-            <p>Logo, paleta y piezas para que la marca se vea igual en la web, en Instagram y en el local. Sin plantillas genéricas.</p>
-          </div>
-        </li>
-        <li>
-          <span class="services__num">05</span>
-          <div>
-            <h3>Soporte y mantenimiento</h3>
-            <p>Hosting, dominio, respaldos, actualizaciones y arreglos. Lo que ya anda sigue andando, y lo que se rompe se resuelve.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section id="trabajo" class="section">
-      <header class="sec">
-        <span class="sec__num">02</span>
-        <h2>Trabajo</h2>
-        <p class="sec__note">Proyectos entregados y funcionando. Dos de ellos se usan todos los días para vender.</p>
-      </header>
-
-      <article class="case">
-        <a class="case__media" href="https://www.estrellitababies.com" target="_blank" rel="noopener">
-          <img src="assets/estrellita-home.webp" alt="Portada de la tienda Estrellita Babies" loading="lazy" width="1440" height="900">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>01</b>Tienda online · En producción</p>
-          <h3>Estrellita Babies</h3>
-          <p class="case__text">
-            Tienda de ropa y calzado infantil americano con más de 150 prendas publicadas.
-            Catálogo por categoría, talle y marca, búsqueda, favoritos y compra como invitado.
-            Checkout con envío por departamento, pago por transferencia con comprobante y
-            seguimiento del pedido; panel propio para cargar prendas, fotos y estados.
-          </p>
-          <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React</li><li>Hostinger</li></ul>
-          <p class="case__links">
-            <a class="arrow" href="https://www.estrellitababies.com" target="_blank" rel="noopener">Ver el sitio</a>
-            <span class="case__hint">Código privado</span>
-          </p>
-        </div>
-      </article>
-
-      <article class="case case--flip">
-        <a class="case__media" href="https://github.com/eduardofleitass/Alto_Repuestos" target="_blank" rel="noopener">
-          <img src="assets/alto-home.webp" alt="Portada de la tienda Alto Repuestos" loading="lazy" width="1440" height="900">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>02</b>Tienda online · Cliente real</p>
-          <h3>Alto Repuestos</h3>
-          <p class="case__text">
-            Catálogo con facetas por marca y categoría, ficha con compatibilidad, carrito y
-            checkout con envío por departamento. El stock se descuenta dentro de la transacción,
-            así dos compras simultáneas no venden la misma pieza; el panel del local cambia el
-            estado del pedido y avisa al cliente por WhatsApp.
-          </p>
-          <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>React 19</li></ul>
-          <p class="case__links">
-            <span class="case__hint">Repositorio privado · demo a pedido</span>
-          </p>
-        </div>
-      </article>
-
-      <article class="case">
-        <a class="case__media case__media--contain" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">
-          <img src="assets/astra.png" alt="Widget Astra Music en la barra de tareas de Windows" loading="lazy" width="680" height="270">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>03</b>App de escritorio · Open source</p>
-          <h3>Astra Music Widget</h3>
-          <p class="case__text">
-            Widget que vive dentro de la barra de tareas de Windows 10 y 11: carátula, título,
-            progreso clicable y controles de la canción, más el volumen de la app. Se engancha a
-            los controles de sesión multimedia de Windows (SMTC), se empaqueta con PyInstaller y
-            se distribuye con releases y manifiesto para winget.
-          </p>
-          <ul class="tags"><li>Python</li><li>Win32</li><li>SMTC</li><li>PyInstaller</li></ul>
-          <p class="case__links">
-            <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget" target="_blank" rel="noopener">Repositorio</a>
-            <a class="arrow" href="https://github.com/eduardofleitass/AstraMusicWidget/releases/latest" target="_blank" rel="noopener">Descargar</a>
-          </p>
-        </div>
-      </article>
-
-      <article class="case case--flip">
-        <a class="case__media" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">
-          <img src="assets/portal.webp" alt="Dashboard del Portal de Herramientas" loading="lazy" width="1440" height="900">
-        </a>
-        <div class="case__body">
-          <p class="case__meta"><b>04</b>Sistema interno · Open source</p>
-          <h3>Portal de Herramientas</h3>
-          <p class="case__text">
-            Un solo lugar para el conocimiento operativo de un equipo de soporte: procedimientos
-            paso a paso, catálogo de errores conocidos con sus diagnósticos y registro de quién
-            hizo qué. Backend NestJS con autenticación JWT, permisos por módulo y frontend React,
-            empaquetable como aplicación de escritorio.
-          </p>
-          <ul class="tags"><li>NestJS</li><li>JWT</li><li>React</li><li>Electron</li></ul>
-          <p class="case__links">
-            <a class="arrow" href="https://github.com/eduardofleitass/PORTAL-HERRAMIENTAS" target="_blank" rel="noopener">Repositorio</a>
-          </p>
-        </div>
-      </article>
-
-      <div class="plates">
-        <article class="plate">
-          <a href="https://github.com/eduardofleitass/TECHNOLOGY_EAS" target="_blank" rel="noopener">
-            <img src="assets/a3.webp" alt="Sitio de A3 Technology E.A.S" loading="lazy" width="1440" height="910">
-          </a>
-          <h3>A3 Technology E.A.S</h3>
-          <p>Sitio corporativo con API de infraestructura TI en un monorepo: NestJS, React 19 y Vitest.</p>
-        </article>
-
-        <article class="plate">
-          <a href="https://github.com/eduardofleitass/CHAT_DE_PRODUCTOS" target="_blank" rel="noopener">
-            <img src="assets/chat-productos.webp" alt="Chat de productos: app web y app móvil" loading="lazy" width="1440" height="900">
-          </a>
-          <h3>Chat de productos</h3>
-          <p>Chat cliente–comercio con ofertas en tiempo real, en web y móvil. Firebase y NestJS.</p>
-        </article>
-
-        <article class="plate">
-          <a href="https://github.com/eduardofleitass/jorgelina_beautysalon" target="_blank" rel="noopener">
-            <img src="assets/jorgelina.webp" alt="Sitio de Jorgelina Beauty Salón" loading="lazy" width="1440" height="910">
-          </a>
-          <h3>Jorgelina Beauty Salón</h3>
-          <p>Sitio y panel de gestión para un salón de belleza, con la identidad del local.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="proceso" class="section">
-      <header class="sec">
-        <span class="sec__num">03</span>
-        <h2>Cómo trabajamos</h2>
-        <p class="sec__note">Cuatro etapas, con el alcance y el precio cerrados antes de escribir código.</p>
-      </header>
-
-      <ol class="steps">
-        <li>
-          <span>01</span>
-          <h3>Relevamiento y propuesta</h3>
-          <p>Nos contás qué necesitás y qué usa hoy tu negocio. Te devolvemos una propuesta con alcance, plazo y precio.</p>
-        </li>
-        <li>
-          <span>02</span>
-          <h3>Alcance cerrado</h3>
-          <p>Qué entra en la primera versión y qué queda para después, por escrito. Sin módulos sorpresa ni costos que aparecen al final.</p>
-        </li>
-        <li>
-          <span>03</span>
-          <h3>Desarrollo por etapas</h3>
-          <p>Avanzamos mostrando algo funcionando en cada entrega, probado en navegador real: carrito, pedido, panel, móvil.</p>
-        </li>
-        <li>
-          <span>04</span>
-          <h3>Puesta en marcha y soporte</h3>
-          <p>Dominio, hosting, credenciales y una explicación de cómo se usa. Después quedamos para lo que haga falta ajustar.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="capacidades" class="section">
-      <header class="sec">
-        <span class="sec__num">04</span>
-        <h2>Capacidades</h2>
-        <p class="sec__note">Con qué construimos, sin lista de logos de adorno.</p>
-      </header>
-
-      <dl class="stack">
-        <div><dt>Frontend</dt><dd>React 19 · TypeScript · Vite · Tailwind · React Native (Expo)</dd></div>
-        <div><dt>Backend</dt><dd>NestJS · Node.js · PHP · Prisma · JWT y REST</dd></div>
-        <div><dt>Datos</dt><dd>MySQL · PostgreSQL · MongoDB · Firebase Realtime Database</dd></div>
-        <div><dt>Escritorio</dt><dd>Python · Win32 y SMTC · PyInstaller · Electron</dd></div>
-        <div><dt>Infra y flujo</dt><dd>Docker · Git y GitHub · GitHub Actions · Hostinger · Vercel</dd></div>
-      </dl>
-    </section>
-
-    <footer id="contacto" class="contact">
-      <p class="kicker">05 — Contacto</p>
-      <h2>Contanos qué<br><em>necesitás</em>.</h2>
-      <p class="contact__lead">
-        Escribinos por WhatsApp con una idea de lo que querés resolver y te decimos si lo podemos
-        hacer, cuánto lleva y cuánto sale. Sin compromiso.
-      </p>
-      <p class="contact__links">
-        <a href="https://wa.me/595972373628" target="_blank" rel="noopener">WhatsApp +595 972 373 628</a>
-        <a href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a>
-      </p>
-      <div class="contact__foot">
-        <span>© <span id="year">2026</span> Stravoneus · Asunción, Paraguay</span>
-        <span class="contact__social">
-          <a href="https://www.instagram.com/stravoneus/" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://github.com/eduardofleitass" target="_blank" rel="noopener">GitHub</a>
-        </span>
-      </div>
-    </footer>
-
-  </main>
-</div>
+</main>
 
 <script src="app.js" defer></script>
 </body>
