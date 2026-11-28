@@ -147,7 +147,7 @@ main{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px);overflow-x:cl
 .dock a.is-on{color:var(--gold-2);background:rgba(201,162,39,.1)}
 
 /* ---------- SECCIONES ---------- */
-.section{padding:clamp(64px,8vw,110px) 0;border-top:1px solid var(--line-soft)}
+.section{padding:clamp(48px,6vw,84px) 0;border-top:1px solid var(--line-soft)}
 .sec{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:18px;margin-bottom:48px}
 .sec__num{font-family:var(--mono);font-size:11px;color:var(--gold-2);padding-top:14px}
 .sec h2{font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1.04;letter-spacing:-.03em;font-weight:800}
@@ -219,13 +219,14 @@ main{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px);overflow-x:cl
 
 /* ---------- PLACAS ---------- */
 .plates{
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,28px);
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,28px);
   margin-top:48px;padding-top:40px;border-top:1px solid var(--line-soft);
 }
 .plate a{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg-2);transition:border-color .3s,transform .3s}
 .plate a:hover{border-color:rgba(227,196,108,.4);transform:translateY(-2px)}
 .plate img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
-.plate h3{font-size:1.02rem;font-weight:700;letter-spacing:-.02em;margin:14px 0 6px}
+.plate__meta{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);margin-top:14px}
+.plate h3{font-size:1.02rem;font-weight:700;letter-spacing:-.02em;margin:6px 0 6px}
 .plate p{font-size:.86rem;line-height:1.6;color:var(--muted)}
 
 /* ---------- PROCESO ---------- */
