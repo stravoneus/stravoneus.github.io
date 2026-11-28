@@ -14,10 +14,12 @@ assets/       capturas reales de los proyectos, en webp
 
 ## Publicarlo
 
-Vive en el repo `eduardofleitass.github.io` (rama `main`, raíz), que GitHub Pages sirve en
-`https://eduardofleitass.github.io`. Para mudarlo a un dominio propio (por ejemplo
-`stravoneus.com`) alcanza con un archivo `CNAME` en la raíz con el dominio y apuntar el DNS
-a GitHub Pages.
+Vive en el repo `stravoneus/stravoneus.github.io` (rama `main`, raíz), que GitHub Pages sirve
+en `https://stravoneus.github.io`. El remoto `origin` es ese; `legacy` apunta al repo viejo
+(`eduardofleitass.github.io`), que hoy solo tiene una página que redirige al nuevo.
+
+Para mudarlo a un dominio propio (por ejemplo `stravoneus.com`) alcanza con un archivo `CNAME`
+en la raíz con el dominio y apuntar el DNS a GitHub Pages.
 
 ```bash
 git add -A
