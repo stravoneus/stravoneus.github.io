@@ -23,8 +23,9 @@
 <meta name="author" content="Stravoneus">
 <link rel="canonical" href="https://stravoneus.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2307080a'/><g fill='none' stroke='%23c9a227' stroke-width='2' stroke-linecap='round'><path d='M14 8h8a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3v-7'/></g><g fill='%23c9a227'><circle cx='8' cy='7' r='1.7'/><circle cx='12' cy='5' r='1.2'/><circle cx='15.5' cy='3.6' r='.9'/></g></svg>">
+<link rel="preload" href="assets/fonts/jakarta-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts-local.css?v=1">
-<link rel="stylesheet" href="styles.css?v=20261123m">
+<link rel="stylesheet" href="styles.css?v=20261123o">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -109,7 +110,7 @@
       <img class="yo__foto" src="assets/eduardo.webp" alt="Eduardo Fleitas, al frente de Stravoneus" width="520" height="650">
       <div class="yo__copy">
         <p class="yo__label">Quién está detrás</p>
-        <h2 class="yo__nombre">Eduardo Fleitas</h2>
+        <h2 class="yo__nombre">Eduardo Fleitas <span class="yo__rol">Fundador</span></h2>
         <p class="yo__texto">
           No hay cuenta de agencia ni equipo que rota: cada proyecto lo desarrollo yo, de principio a fin.
           Relevamiento, código, puesta en marcha y soporte los ves con la misma persona que los construye.
@@ -178,7 +179,7 @@
       </a>
       <div class="case__body">
         <p class="case__meta"><b>01</b>Tienda online · En producción</p>
-        <h3>Estrellita Babies</h3>
+        <h3><a class="case__link" href="trabajo/estrellita-babies/">Estrellita Babies</a></h3>
         <p class="case__text">
           Tienda de ropa y calzado infantil americano con más de 150 prendas publicadas.
           Catálogo por categoría, talle y marca, búsqueda, favoritos y compra como invitado.
@@ -199,7 +200,7 @@
       </a>
       <div class="case__body">
         <p class="case__meta"><b>02</b>Sitio corporativo · API</p>
-        <h3>A3 Technology E.A.S</h3>
+        <h3><a class="case__link" href="trabajo/a3-technology/">A3 Technology E.A.S</a></h3>
         <p class="case__text">
           Sitio corporativo y su API en un mismo repositorio: el backend NestJS expone los
           servicios de infraestructura TI y el frontend React 19 los presenta con una identidad
@@ -219,7 +220,7 @@
       </a>
       <div class="case__body">
         <p class="case__meta"><b>03</b>App de escritorio · Open source</p>
-        <h3>Astra Music Widget</h3>
+        <h3><a class="case__link" href="trabajo/astra-music-widget/">Astra Music Widget</a></h3>
         <p class="case__text">
           Widget que vive dentro de la barra de tareas de Windows 10 y 11: carátula, título,
           progreso clicable y controles de la canción, más el volumen de la app. Se engancha a
@@ -240,7 +241,7 @@
       </a>
       <div class="case__body">
         <p class="case__meta"><b>04</b>Sistema interno · Open source</p>
-        <h3>Portal de Herramientas</h3>
+        <h3><a class="case__link" href="trabajo/portal-de-herramientas/">Portal de Herramientas</a></h3>
         <p class="case__text">
           Un solo lugar para el conocimiento operativo de un equipo de soporte: procedimientos
           paso a paso, catálogo de errores conocidos con sus diagnósticos y registro de quién
@@ -259,7 +260,7 @@
           <img src="assets/chat-productos.webp" alt="Chat de productos: app web y app móvil" loading="lazy" width="1440" height="900">
         </a>
         <p class="plate__meta">Demo técnica · Web y móvil</p>
-        <h3>Chat de productos</h3>
+        <h3><a class="case__link" href="trabajo/chat-de-productos/">Chat de productos</a></h3>
         <p>Dos apps hablando en tiempo real: el comercio manda una oferta y el cliente la acepta. React Native, Firebase y NestJS.</p>
       </article>
       <article class="plate">
@@ -267,7 +268,7 @@
           <img src="assets/jorgelina.webp" alt="Sitio de Jorgelina Beauty Salón" loading="lazy" width="1440" height="910">
         </a>
         <p class="plate__meta">Sitio y panel</p>
-        <h3>Jorgelina Beauty Salón</h3>
+        <h3><a class="case__link" href="trabajo/jorgelina-beauty-salon/">Jorgelina Beauty Salón</a></h3>
         <p>Sitio y panel de gestión para un salón de belleza, con la identidad del local.</p>
       </article>
     </div>
@@ -281,10 +282,10 @@
     </header>
 
     <ol class="steps">
-      <li><span>01</span><h3>Relevamiento y propuesta</h3><p>Nos contás qué necesitás y qué usa hoy tu negocio. Te devolvemos una propuesta con alcance, plazo y precio.</p></li>
-      <li><span>02</span><h3>Alcance cerrado</h3><p>Qué entra en la primera versión y qué queda para después, por escrito. Sin costos que aparecen al final.</p></li>
-      <li><span>03</span><h3>Desarrollo por etapas</h3><p>Avanzamos mostrando algo funcionando en cada entrega, probado en navegador real: carrito, pedido, panel, móvil.</p></li>
-      <li><span>04</span><h3>Puesta en marcha y soporte</h3><p>Dominio, hosting, credenciales y una explicación de cómo se usa. Después quedamos para lo que haga falta ajustar.</p></li>
+      <li><span>01</span><h3>Relevamiento y propuesta</h3><p>Nos contás qué necesitás y qué usa hoy tu negocio. Te devolvemos una propuesta con alcance, plazo y precio.</p><em class="steps__plazo">2 a 4 días</em></li>
+      <li><span>02</span><h3>Alcance cerrado</h3><p>Qué entra en la primera versión y qué queda para después, por escrito. Sin costos que aparecen al final.</p><em class="steps__plazo">1 semana</em></li>
+      <li><span>03</span><h3>Desarrollo por etapas</h3><p>Avanzamos mostrando algo funcionando en cada entrega, probado en navegador real: carrito, pedido, panel, móvil.</p><em class="steps__plazo">3 a 8 semanas</em></li>
+      <li><span>04</span><h3>Puesta en marcha y soporte</h3><p>Dominio, hosting, credenciales y una explicación de cómo se usa. Después quedamos para lo que haga falta ajustar.</p><em class="steps__plazo">3 a 5 días</em></li>
     </ol>
 
     <div class="terms">
@@ -323,6 +324,10 @@
       <details>
         <summary>¿Cuánto cuesta un proyecto?</summary>
         <p>Cada línea tiene su punto de partida: sitios desde Gs. 2.500.000, tiendas online desde Gs. 6.000.000 y sistemas a medida desde Gs. 12.000.000. Después del relevamiento te damos una propuesta con el precio cerrado, no un rango que se mueve.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto tarda?</summary>
+        <p>Un sitio o landing: 2 a 3 semanas. Una tienda online con panel: 4 a 6 semanas. Un sistema a medida: 6 a 10 semanas. El plazo queda escrito en la propuesta y avanza por entregas, así ves algo funcionando desde la primera semana.</p>
       </details>
       <details>
         <summary>¿Cómo se paga?</summary>
