@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP Multiservicios — Caso · Stravoneus</title>
+<meta name="description" content="Sistema de gestión para una empresa de refrigeración, plomería y albañilería: órdenes, agenda, mantenimientos y presupuestos que se firman por link.">
+<meta property="og:title" content="MP Multiservicios — Stravoneus">
+<meta property="og:description" content="Órdenes, agenda, mantenimientos y presupuestos con firma para un servicio técnico.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://stravoneus.github.io/trabajo/mp-multiservicios/">
+<meta property="og:image" content="https://stravoneus.github.io/assets/og-mp-multiservicios.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://stravoneus.github.io/trabajo/mp-multiservicios/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2307080a'/><g fill='none' stroke='%23c9a227' stroke-width='2' stroke-linecap='round'><path d='M14 8h8a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3v-7'/></g></svg>">
+<link rel="preload" href="../../assets/fonts/jakarta-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="shortcut icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../fonts-local.css">
+<link rel="stylesheet" href="../../styles.css?v=20261201d">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "MP Multiservicios",
+  "description": "Sistema de gestión de servicio técnico: órdenes de trabajo con fotos y conformidad, agenda, mantenimientos con aviso, presupuestos firmados por link público y comprobantes con estado de cobro.",
+  "url": "https://stravoneus.github.io/trabajo/mp-multiservicios/",
+  "image": "https://stravoneus.github.io/assets/og-mp-multiservicios.png",
+  "dateCreated": "2026",
+  "inLanguage": "es-PY",
+  "creator": {
+    "@type": "Organization",
+    "name": "Stravoneus",
+    "url": "https://stravoneus.github.io/"
+  },
+  "keywords": "React, NestJS, PHP, MySQL, PWA"
+}
+</script>
+</head>
+<body class="caso">
+
+<header class="top">
+  <a class="brand" href="../../index.html" aria-label="Stravoneus, inicio">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M14 8.5h7.5a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-10a3 3 0 0 1-3-3V14"/>
+      </g>
+      <g fill="currentColor"><circle cx="8.5" cy="8" r="1.7"/><circle cx="12.4" cy="5.6" r="1.2"/><circle cx="15.4" cy="4" r=".85"/></g>
+    </svg>
+    <span>stravoneus</span>
+  </a>
+  <div class="top__right">
+    <a class="top__back" href="../../index.html">← Volver al sitio</a>
+  </div>
+</header>
+
+<main class="caso__main">
+  <p class="caso__tag">Sistema a medida · Instalación privada</p>
+  <h1 class="caso__titulo">MP Multiservicios</h1>
+  <p class="caso__resumen">Órdenes, agenda, mantenimientos y presupuestos de un servicio técnico, en un solo lugar.</p>
+  <dl class="caso__ficha">
+    <div><dt>Rol</dt><dd>Diseño y desarrollo</dd></div>
+    <div><dt>Año</dt><dd>2026</dd></div>
+    <div><dt>Estado</dt><dd>Instalación privada</dd></div>
+    <div><dt>Duración</dt><dd>6 a 10 semanas</dd></div>
+  </dl>
+  <img class="caso__foto" src="../../assets/mp-multiservicios.webp" alt="Panel y presupuestos de MP Multiservicios en escritorio y celular" width="1440" height="900" fetchpriority="high">
+  <section class="caso__bloque"><h2>El problema</h2>
+    <p>El trabajo vivía en el WhatsApp de cada técnico: el historial de un equipo se perdía, los mantenimientos se vencían sin que nadie avisara y los presupuestos se mandaban como foto o audio, sin constancia de que el cliente los hubiera aceptado.</p>
+  </section>
+  <section class="caso__bloque"><h2>Qué construimos</h2>
+    <ul class="caso__lista">
+      <li>Clientes y equipos con ficha propia: marca, modelo, serie e historial de intervenciones.</li>
+      <li>Órdenes de trabajo correlativas, con técnico asignado, materiales y fotos de antes y después.</li>
+      <li>Agenda semanal por técnico y vista «Hoy» en el celular.</li>
+      <li>Mantenimientos que se calculan solos al cerrar una orden, con panel de vencimientos y el mensaje de WhatsApp listo para mandar.</li>
+      <li>Presupuestos con IVA discriminado, firma del cliente por link público y PDF que queda bloqueado al aceptar: el presupuesto aceptado no se puede editar.</li>
+      <li>Comprobante de trabajo con estado de cobro (pendiente, parcial o pagado).</li>
+      <li>Panel con lo del día, vencimientos, presupuestos sin respuesta y lo facturado en el mes.</li>
+      <li>Dos roles: administrador y técnico, que ve sólo sus órdenes y su agenda.</li>
+      <li>Se instala en el celular como aplicación, sin pasar por una tienda de apps.</li>
+    </ul>
+  </section>
+  <section class="caso__bloque"><h2>Stack</h2>
+    <ul class="caso__stack"><li>React</li><li>NestJS</li><li>PHP</li><li>MySQL</li><li>PWA</li></ul>
+  </section>
+  <div class="caso__acciones">
+    <p class="caso__nota">El sistema corre en la instalación del cliente: el código y los datos son suyos, por eso no hay un sitio público que mostrar.</p>
+  </div>
+  <aside class="caso__cta">
+    <p>¿Tenés algo parecido en mente?</p>
+    <a class="btn-wa" href="https://wa.me/595972373628?text=Hola%2C%20les%20escribo%20para%20consultar%20por%20un%20presupuesto." target="_blank" rel="noopener">Hablemos por WhatsApp</a>
+  </aside>
+  <a class="caso__siguiente" href="../chat-de-productos/">
+    <span>Siguiente caso</span>
+    <strong>Chat de productos</strong>
+  </a>
+</main>
+<footer class="caso__pie">
+  <p>© 2026 Stravoneus · Asunción, Paraguay</p>
+  <p><a href="../../index.html">Inicio</a> · <a href="mailto:stravoneus@gmail.com">stravoneus@gmail.com</a> · <a href="../../privacidad/">Privacidad</a> · <a href="https://wa.me/595972373628?text=Hola%2C%20les%20escribo%20para%20consultar%20por%20un%20presupuesto." target="_blank" rel="noopener">WhatsApp</a></p>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c58ef153ef944259a5a0327a580662ed"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
