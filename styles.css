@@ -75,7 +75,7 @@ main{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
 .hero h1{
   margin-top:22px;
   font-size:clamp(2.5rem,5.4vw,4.5rem);line-height:1.01;letter-spacing:-.038em;font-weight:800;
-  max-width:15ch;
+  max-width:19ch;
 }
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero__lead{
@@ -510,3 +510,82 @@ main{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
 .cita__donde{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
 .cita__donde a{color:var(--gold-2);text-decoration:none;border-bottom:1px solid rgba(201,162,39,.35)}
 .cita__pedir{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line-soft)}
+
+
+/* ============================================================
+   v5 — capa técnica: retícula de fondo, cinta de stack y hover
+   ============================================================ */
+
+/* retícula tenue, difuminada en los bordes (máscara, nunca un recorte) */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.032) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.032) 1px,transparent 1px);
+  background-size:92px 92px;
+  -webkit-mask-image:radial-gradient(78% 62% at 50% 6%,#000 0%,rgba(0,0,0,.55) 48%,transparent 82%);
+          mask-image:radial-gradient(78% 62% at 50% 6%,#000 0%,rgba(0,0,0,.55) 48%,transparent 82%);
+}
+
+/* línea de estado del hero */
+.hero__status{
+  display:flex;align-items:center;gap:10px;margin-top:26px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+}
+.hero__status .pulse{width:7px;height:7px;border-radius:50%;background:var(--gold-2);flex:none;
+  box-shadow:0 0 0 0 rgba(227,196,108,.55);animation:pulso 2.6s ease-out infinite}
+@keyframes pulso{
+  0%{box-shadow:0 0 0 0 rgba(227,196,108,.5)}
+  70%{box-shadow:0 0 0 9px rgba(227,196,108,0)}
+  100%{box-shadow:0 0 0 0 rgba(227,196,108,0)}
+}
+.hero__status b{color:var(--ink-soft);font-weight:500}
+
+/* cinta de stack: dos copias del grupo, -50% y vuelta */
+.tech{
+  position:relative;margin:0;padding:0;border-top:1px solid var(--line-soft);
+  border-bottom:1px solid var(--line-soft);overflow:hidden;
+  background:linear-gradient(90deg,rgba(255,255,255,.02),transparent 22%,transparent 78%,rgba(255,255,255,.02));
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
+}
+.tech__track{display:flex;width:max-content;animation:cinta 38s linear infinite}
+.tech:hover .tech__track{animation-play-state:paused}
+.tech__group{display:flex;align-items:center;gap:30px;padding:17px 15px 15px}
+.tech__group span{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--muted);white-space:nowrap;
+}
+.tech__group span:nth-child(4n+1){color:var(--ink-soft)}
+.tech__group i{color:var(--gold);font-style:normal;font-size:9px;opacity:.75}
+@keyframes cinta{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* tarjetas de caso: se levantan y el marco se enciende */
+.case{transition:transform .4s cubic-bezier(.2,.6,.3,1),border-color .4s ease,background-color .4s ease}
+.case:hover{transform:translateY(-5px);border-color:rgba(201,162,39,.34)}
+.case__media img{transition:transform .9s cubic-bezier(.2,.6,.3,1)}
+.case:hover .case__media img{transform:scale(1.025)}
+.case__link{transition:color .25s ease,border-color .25s ease}
+
+/* botón secundario: se enciende en dorado */
+.btn-ghost{transition:border-color .25s ease,color .25s ease,background-color .25s ease}
+.btn-ghost:hover{border-color:rgba(201,162,39,.5);color:var(--gold-2)}
+
+@media (prefers-reduced-motion:reduce){
+  .tech__track{animation:none}
+  .hero__status .pulse{animation:none}
+  .case{transition:none}
+  .case:hover{transform:none}
+  .case:hover .case__media img{transform:none}
+}
+
+@media (max-width:560px){
+  .hero h1{max-width:none}
+  .hero__status{font-size:10px;letter-spacing:.1em;flex-wrap:wrap;row-gap:5px}
+}
+
+@media (max-width:560px){
+  .hero h1{font-size:clamp(2.05rem,8.6vw,2.5rem)}
+  .hero h1 em{white-space:nowrap}
+  .hide-sm{display:none}
+}
